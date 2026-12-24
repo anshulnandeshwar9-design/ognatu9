@@ -19,3 +19,4 @@ print(natu >= anshul)
 num = 15
 num %= 5
 print("the addition :",num)
+
